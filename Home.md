@@ -1,0 +1,1 @@
+Welcome to the home page for IPyNotes. I'll be using this wiki to store my thoughts on using IPyNotes and on what code to write or change in the future.
